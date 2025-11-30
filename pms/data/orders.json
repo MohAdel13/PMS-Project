@@ -1,0 +1,64 @@
+[
+    {
+        "name": "Mohamed Adel",
+        "email": "mo12@gmail.com",
+        "address": "First Settlement",
+        "phone": "1011132906",
+        "notes": "hello, hello",
+        "order-details": {
+            "total": "89.9",
+            "currency": "USD",
+            "quantity": "2",
+            "cartItems": [
+                {
+                    "product-id": "3",
+                    "name": "Slim Fit Blue Jeans",
+                    "price": "51.9",
+                    "quantity": "1"
+                },
+                {
+                    "product-id": "4",
+                    "name": "White Cotton Shirt",
+                    "price": "38",
+                    "quantity": "1"
+                }
+            ]
+        },
+        "order-id": 0,
+        "status": "accepted"
+    },
+    {
+        "name": "Alaa Seliman",
+        "email": "Alaa@e.com",
+        "address": "26 alouba st, al-haram district, giza government",
+        "phone": "1011132906",
+        "notes": "Hello, I need the order to be well wrapped, as it&amp;#039;s a gift.",
+        "order-details": {
+            "total": "422.39",
+            "currency": "USD",
+            "quantity": "9",
+            "cartItems": [
+                {
+                    "product-id": "3",
+                    "name": "Slim Fit Blue Jeans",
+                    "price": "51.9",
+                    "quantity": "1"
+                },
+                {
+                    "product-id": "1",
+                    "name": "Classic Black Hoodie",
+                    "price": "30.99",
+                    "quantity": "1"
+                },
+                {
+                    "product-id": "7",
+                    "name": "Winter Knit Sweater",
+                    "price": "48.5",
+                    "quantity": "7"
+                }
+            ]
+        },
+        "order-id": 1,
+        "status": "pending"
+    }
+]

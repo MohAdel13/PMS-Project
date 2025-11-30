@@ -1,0 +1,214 @@
+[
+    {
+        "product-id": 1,
+        "name": "Classic Black Hoodie",
+        "price": 45.99,
+        "currency": "USD",
+        "rate": 5,
+        "description": "A soft cotton hoodie with a relaxed fit, perfect for everyday wear.",
+        "image": "hoodie_black.jpg",
+        "sale": true,
+        "discount": 15,
+        "price_after_discount": 30.99
+    },
+    {
+        "product-id": 2,
+        "name": "Streetwear Oversized T-Shirt",
+        "price": 29.5,
+        "currency": "USD",
+        "rate": 4,
+        "description": "Oversized premium cotton T-shirt for a modern casual style.",
+        "image": "tshirt_oversized.jpg",
+        "sale": false
+    },
+    {
+        "product-id": 3,
+        "name": "Slim Fit Blue Jeans",
+        "price": 59.9,
+        "currency": "USD",
+        "rate": 5,
+        "description": "High-quality stretch denim jeans with a clean slim silhouette.",
+        "image": "jeans_slim_blue.jpg",
+        "sale": true,
+        "discount": 8,
+        "price_after_discount": 51.9
+    },
+    {
+        "product-id": 4,
+        "name": "White Cotton Shirt",
+        "price": 38,
+        "currency": "USD",
+        "rate": 4,
+        "description": "Classic white shirt suitable for business and casual occasions.",
+        "image": "shirt_white_cotton.jpg",
+        "sale": false
+    },
+    {
+        "product-id": 5,
+        "name": "Beige Chino Pants",
+        "price": 49.25,
+        "currency": "USD",
+        "rate": 4,
+        "description": "Comfortable chinos crafted with breathable cotton material.",
+        "image": "chinos_beige.jpg",
+        "sale": false
+    },
+    {
+        "product-id": 6,
+        "name": "Black Leather Jacket",
+        "price": 120,
+        "currency": "USD",
+        "rate": 5,
+        "description": "Premium faux-leather jacket with metal zipper details.",
+        "image": "leather_jacket_black.jpg",
+        "sale": false
+    },
+    {
+        "product-id": 7,
+        "name": "Winter Knit Sweater",
+        "price": 55.5,
+        "currency": "USD",
+        "rate": 5,
+        "description": "Thick knitted sweater designed for warmth and comfort.",
+        "image": "sweater_knit_winter.jpg",
+        "sale": true,
+        "discount": 7,
+        "price_after_discount": 48.5
+    },
+    {
+        "product-id": 8,
+        "name": "Soft Jogger Pants",
+        "price": 33.75,
+        "currency": "USD",
+        "rate": 4,
+        "description": "Fleece jogger pants with elastic waist and ankle cuffs.",
+        "image": "joggers_soft.jpg",
+        "sale": false
+    },
+    {
+        "product-id": 9,
+        "name": "Denim Jacket",
+        "price": 70,
+        "currency": "USD",
+        "rate": 5,
+        "description": "Vintage-wash denim jacket with a timeless street look.",
+        "image": "jacket_denim.jpg",
+        "sale": false
+    },
+    {
+        "product-id": 10,
+        "name": "Graphic Print Tee",
+        "price": 27.9,
+        "currency": "USD",
+        "rate": 4,
+        "description": "Bold printed T-shirt with vibrant high-quality graphic.",
+        "image": "tshirt_graphic.jpg",
+        "sale": false
+    },
+    {
+        "product-id": 11,
+        "name": "Longline Cardigan",
+        "price": 48.99,
+        "currency": "USD",
+        "rate": 5,
+        "description": "Stylish cozy cardigan perfect for layering.",
+        "image": "cardigan_longline.jpg",
+        "sale": false
+    },
+    {
+        "product-id": 12,
+        "name": "Sports Training Shorts",
+        "price": 22.5,
+        "currency": "USD",
+        "rate": 4,
+        "description": "Lightweight breathable shorts ideal for workouts.",
+        "image": "shorts_training.jpg",
+        "sale": true,
+        "discount": 3,
+        "price_after_discount": 19.5
+    },
+    {
+        "product-id": 13,
+        "name": "Summer Floral Dress",
+        "price": 42,
+        "currency": "USD",
+        "rate": 5,
+        "description": "Light airy floral dress suitable for spring and summer.",
+        "image": "dress_floral.jpg",
+        "sale": true,
+        "discount": 10,
+        "price_after_discount": 32
+    },
+    {
+        "product-id": 14,
+        "name": "Fleece Winter Jacket",
+        "price": 99.9,
+        "currency": "USD",
+        "rate": 5,
+        "description": "Thick fleece jacket providing warmth and style in cold weather.",
+        "image": "jacket_fleece.jpg",
+        "sale": true,
+        "discount": 20,
+        "price_after_discount": 79.9
+    },
+    {
+        "product-id": 15,
+        "name": "Cotton Polo Shirt",
+        "price": 34.5,
+        "currency": "USD",
+        "rate": 4,
+        "description": "Classic polo with breathable cotton and a casual fit.",
+        "image": "polo_cotton.jpg",
+        "sale": false
+    },
+    {
+        "product-id": 16,
+        "name": "Cargo Pants",
+        "price": 52.2,
+        "currency": "USD",
+        "rate": 4,
+        "description": "Durable multi-pocket cargo pants for style and utility.",
+        "image": "cargo_pants.jpg",
+        "sale": false
+    },
+    {
+        "product-id": 17,
+        "name": "Puffer Jacket",
+        "price": 110,
+        "currency": "USD",
+        "rate": 5,
+        "description": "Warm puffer jacket with wind protection and insulation.",
+        "image": "jacket_puffer.jpg",
+        "sale": false
+    },
+    {
+        "product-id": 18,
+        "name": "Plaid Casual Shirt",
+        "price": 37.7,
+        "currency": "USD",
+        "rate": 4,
+        "description": "Soft plaid shirt that pairs well with jeans or chinos.",
+        "image": "shirt_plaid.jpg",
+        "sale": false
+    },
+    {
+        "product-id": 19,
+        "name": "Premium Wool Coat",
+        "price": 150,
+        "currency": "USD",
+        "rate": 5,
+        "description": "Elegant winter wool coat for a high-end fashion statement.",
+        "image": "coat_wool_premium.jpg",
+        "sale": false
+    },
+    {
+        "product-id": 20,
+        "name": "Vintage Washed Hoodie",
+        "price": "63.4",
+        "currency": "USD",
+        "rate": 5,
+        "description": "A premium vintage-washed hoodie with soft interior lining and a relaxed streetwear look.",
+        "image": "hoodie_vintage_wash.jpg",
+        "sale": false
+    }
+]
